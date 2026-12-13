@@ -1,24 +1,22 @@
 ---
 title: "Design é um problema técnico. Trate como tal."
-description: "Design é uma das coisas que menos gosto de fazer, Escrevi sobre o que aconteceu quando você trata estética como engenharia."
+description: "Discovery, feedback genérico, premissa errada de negócio e documentação: o que aprendi entregando 5 painéis de stand em 2 semanas."
 date: 2026-03-13T08:56:14-03:00
 author: "Troli"
-posttype: ["design"]     
-milestone: []    
-roadmap: []      
-tags: ["design", "figma", "UI/UX"]
+posttype: ["produto"]
+tags: ["discovery", "ux", "design", "figma"]
 draft: false
 ---
 
 {{< meta-data >}}
 
-Primeiro projeto profissional de design: 5 painéis pra stand de feira corporativa, CMYK, 300 PPI, entrega em 2 semanas. Não nada gosto de design, mas fiz. Esse post é sobre o processo de ser ruim em algo novo.
+Primeiro projeto profissional de design: 5 painéis pra stand de feira corporativa, CMYK, 300 PPI, entrega em 2 semanas. Não gosto nada de design, mas fiz. Esse post é sobre o processo de ser ruim em algo novo.
 
 ## Quando o design bate a porta
 
 Houve a oportunidade de fazer um projeto simples no papel de design: criar 5 painéis pra um stand de uma feira comercial. Cliente de logística, identidade visual definida, requisitos técnicos claros.
 
-Meus conhecimento eram apenas de Figma e o básico.
+Meus conhecimentos eram apenas o básico de Figma.
 Experiência com projetos de impressão: zero. 
 Vontade de fazer design: também zero.
 

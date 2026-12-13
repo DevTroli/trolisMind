@@ -1,51 +1,64 @@
 ---
 title: "Sobre Mim"
 date: 2025-10-03T11:05:26-03:00
+lastmod: 2026-12-13T12:00:00-03:00
 type: "page"
-description: "Página institucional"
+description: "Quem é Pablo Troli — Produto Digital, Agilidade e base prática em Engenharia de Software."
 draft: false
 ---
 
-## Prazer, eu sou o Troli 🤝
-Um Desenvolvedor que está focado em aprimorar suas habilidades de comunicação por meio desse blog. Meu objetivo com este blog é simples, **documentar minha jornada técnica e humana**, criar um "backup dos meus conhecimentos" que me ajude a organizar ideias, compartilhar experiências reais e, quem sabe, inspirar outros pessoas a aprimorarem suas habilidades técnicas ou sociais.
+## Prazer, eu sou o Pablo Troli
 
-## 💭 Minha Filosofia
+Sou estudante de **Desenvolvimento de Software Multiplataforma na Fatec Praia Grande** (3º semestre concluído) e direciono minha carreira para **Produto Digital dentro de TI** — unindo discovery, priorização de backlog e comunicação clara com base prática em engenharia de software.
+
+Comecei escrevendo código e entregando sistemas em produção. No processo, percebi que os problemas mais caros em tecnologia raramente estão na sintaxe: estão em entender mal a dor do usuário, construir o que não gera valor ou perder o contexto entre negócio e engenharia. Este blog nasceu como um laboratório de comunicação e registro público dessa jornada.
+
+---
+
+## Experiência e Projetos Principais
+
+- **Palácio Mental (projeto de extensão — Fatec Praia Grande, abr/2026–atual):** idealizador e Product Owner (papel definido pela estrutura Scrum da disciplina de Gestão Ágil). Conduzi 10 entrevistas de validação com estudantes, um afiliado do CAMP-PG e um membro da gestão, priorizei o backlog em 5 milestones (44 issues fechadas) com foco em escopo enxuto e acompanhei o piloto no CAMP-PG (~20 membros) até o lançamento da v1.0 em dezembro de 2026. Finalista em 4º lugar no PGTECH e participante dos programas PIER e SuperNova do Sebrae.
+- **Gonzaguinha Conveniências (desenvolvedor Full Stack freelance, out/2024–nov/2025):** levantei regras de negócio direto com a operação e desenvolvi em Django e PostgreSQL um sistema de PDV, estoque e comandas para 4 atendentes e mais de 2.000 produtos, reduzindo de 5 a 6 horas diárias de trabalho manual.
+- **Monitoria de Lógica de Programação (Fatec Praia Grande, mar–jul/2026):** apoiei o professor da disciplina e ensinei lógica em C# a 5 alunos do 1º ciclo.
+- **Atlética da Fatec Praia Grande (gestão 2027–2029):** presidente eleito na primeira candidatura, liderando uma chapa de 8 integrantes com planejamento de metas por trimestre, semestre e ano.
+
+---
+
+## Habilidades
+
+### Produto, Agilidade e Gestão
+- **Práticas:** Scrum, gestão e priorização de backlog, discovery (entrevistas de validação), definição de escopo e critérios de aceite
+- **Ferramentas:** GitHub Projects, Trello, Miro, Figma
+
+### Base Técnica e IA Aplicada
+- **Desenvolvimento:** Python/Django, Java/Spring Boot, JavaScript/Next.js/Vue.js
+- **Dados:** PostgreSQL, MySQL, MongoDB, Redis
+- **Infraestrutura e entrega:** Docker, Git, GitHub Actions, DNS e CI/CD
+- **IA no fluxo de trabalho:** Perplexity, Claude, ChatGPT, Codex e Manus AI aplicados a pesquisa, escrita, testes e auditoria
+
+### Idiomas
+- Português (nativo)
+- Inglês B2 (EF SET)
+
+---
+
+## Filosofia de Escrita
 
 > *"O blog perfeito não existe — just fucking write!"*  
 > — Fabio Akita
 
-Demorei pra entender isso. Passei **semanas** obcecado em escolher o gerador estático perfeito, configurar temas, otimizar SEO, criar taxonomias complexas — tudo menos o que realmente importava: **escrever**. Caí na armadilha clássica que o Akita descreve: gastei energia construindo a ferramenta ideal enquanto o músculo da comunicação atrofiava. Foi quando percebi que não precisava do blog perfeito, precisava de um lugar onde pudesse **errar publicamente** e aprender com o processo. O conteúdo não melhora a stack, e a stack não arruma habilidade de comunicação — só a prática constante de escrever faz isso. Então aqui estou, com um blog "suficientemente bom" e o compromisso de focar no que me trouxe aqui: documentar a jornada, organizar o caos interno e, principalmente, aprender a comunicar ideias técnicas de forma humana.
+Passei tempo demais tentando montar a ferramenta perfeita antes de publicar o primeiro texto. Quando finalmente coloquei o blog no ar, entendi o essencial: ferramenta nenhuma substitui clareza de pensamento. Por isso, este espaço segue quatro regras simples:
 
-Foi essa epifania que moldou os princípios que guiam este espaço:
+- **Contexto > Tecnologia:** software existe para resolver problemas reais de pessoas reais.
+- **Autenticidade > Autoridade:** escrevo a partir do que testei, errei e aprendi na prática.
+- **Profundidade > Velocidade:** prefiro análises que continuem úteis daqui a 3 anos do que hypes de uma semana.
+- **Conexão > Conteúdo isolado:** produto, gestão e engenharia fazem parte da mesma conversa.
 
-- **📝 Conteúdo > Tecnologia**: O que mais importa para mim é a comunicação que foi precisa para tomar as decisões técnicas na vida real, pois software não arruma software e sim habilidades humanas
-- **🎯 Autenticidade > autoridade**: Escrevo a partir da trincheira, não do pedestal
-- **🔬 Profundidade acima velocidade**: Prefiro análises atemporais do que hypes passageiros
-- **🔗 Conexão sobre conhecimento isolado**: Cada post faz parte de uma teia maior de experiências e aprendizados
+---
 
-## 🛠️ Minhas Experiências
-> Acredito que **tecnologia é ferramenta para resolver problemas reais**. Meus projetos de software sempre buscam entregar valor prático e utilitário alinhado ao usuário ou eu mesmo.
+## Contato e Links
 
-### 💻 Stack Técnico
-- **Linguagens**: Python, JavaScript
-- **Frameworks**: Django, FastAPI ,React, Next.js,
-- **Bancos de Dados**: PostgreSQL, Oracle
-- **DevOps**: Docker, CI/CD (GitHub Actions), Kubernetes, Terraform
-- **Sistemas Operacional que uso**: Linux (I use Arch btw haha)
-
-### 🌍 Idiomas
-- 🇧🇷 Português (nativo)
-- 🇺🇸 Inglês (B2 - Upper Intermediate)
-
-## 🧠 Minhas crenças
-
-- ✅ Aprender é uma **Maratona**, não um Sprint
-- ✅ Comunicar bem é tão importante quanto programar bem, por isso criei esse blog para melhor minha escrita e comunicação
-- ✅ Errar é parte crucial do processo — por isso documento os erros tanto quanto os acertos
-- ✅ O melhor código é aquele que resolve o problema e se comunica bem com o **usuário**, não só o programador
-
-## 📫 Contato & Redes
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/pablotroli/)
-- 🐙 [GitHub](https://github.com/DevTroli)
-- 📧 Email: brawlixo123@gmail.com
+- **Portfólio e CV:** [pablotroli.com](https://pablotroli.com)
+- **LinkedIn:** [linkedin.com/in/pablotroli](https://www.linkedin.com/in/pablotroli/)
+- **GitHub:** [github.com/DevTroli](https://github.com/DevTroli)
+- **E-mail:** [contato@pablotroli.com](mailto:contato@pablotroli.com)

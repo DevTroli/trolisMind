@@ -3,8 +3,8 @@ title: "Tempo de leitura: a feature mais barata do seu blog"
 description: "Tempo estimado de leitura não é enfeite — é a menor feature de UX que mais impacta a decisão do leitor. Como implementei no meu blog com Hugo e o que aprendi no caminho."
 date: 2026-04-30T10:00:00-03:00
 author: "Troli"
-posttype: ["design"]
-tags: ["ux", "hugo", "tempo-de-leitura", "blog"]
+posttype: ["produto"]
+tags: ["produto", "ux", "hugo"]
 draft: false
 ---
 
@@ -14,7 +14,7 @@ Tempo de leitura estimado é a feature mais barata que você pode adicionar ao s
 
 ---
 
-## O problema de básico de UX em blogs
+## O problema básico de UX em blogs
 
 Você entra num blog. Vê um título interessante. Abre o post.
 

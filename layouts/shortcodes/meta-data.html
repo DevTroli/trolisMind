@@ -1,10 +1,16 @@
 <div
-  class="hx-mb-6 hx-pb-3 hx-text-sm hx-text-gray-600 dark:hx-text-gray-400"
-  style="text-align: center; border-bottom: 1px solid var(--gray-200)"
+  class="hx:mb-6 hx:pb-3 hx:text-sm hx:text-gray-600 dark:hx:text-gray-400 hx:flex hx:flex-wrap hx:items-center hx:justify-center hx:gap-2 hx:border-b hx:border-gray-200 dark:hx:border-neutral-800"
 >
-  {{ if .Page.Params.author }} {{ .Page.Params.author }}{{ end }} | {{.Page.Date.Format "02 Jan 2006" }} | {{ partial "reading-time.html" . }} {{ if .Page.Params.posttype }} |
-  <span
-    class="hx-px-2 hx-py-0.5 hx-bg-gray-100 dark:hx-bg-gray-800 hx-rounded hx-text-xs"
-  >{{ index .Page.Params.posttype 0 | title }}</span
-  >{{ end }}
+  {{ if .Page.Params.author }}<span>{{ .Page.Params.author }}</span><span>·</span>{{ end }}
+  <time datetime="{{ .Page.Date.Format "2006-01-02" }}">{{ .Page.Date.Format "02 Jan 2006" }}</time>
+  <span>·</span>
+  {{ partial "reading-time.html" . }}
+  {{ with .Page.Params.posttype }}
+    {{- $pt := index . 0 -}}
+    <span>·</span>
+    <a
+      href="{{ printf "/posttype/%s/" ($pt | urlize) | relURL }}"
+      class="hx:px-2.5 hx:py-0.5 hx:bg-gray-100 dark:hx:bg-neutral-800 hx:rounded-full hx:text-xs hx:font-medium hx:no-underline hover:hx:opacity-80"
+    >{{ $pt | title }}</a>
+  {{ end }}
 </div>

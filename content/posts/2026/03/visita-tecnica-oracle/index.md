@@ -3,16 +3,14 @@ title: "Na Oracle: Percebi o quanto preciso crescer/estudar"
 description: "Entre uma infraestrutura gigantesca e IA dedicada, vi o futuro de perto, mas saí com uma lição simples."
 date: 2026-03-19T07:49:09-03:00
 author: "Troli"
-posttype: ["careernotes"]
-milestone: []
-roadmap: []
-tags: ["VisitaTécnica","InteligênciaArtificial","JornadaDev", "Infra"]
+posttype: ["carreira"]
+tags: ["carreira", "ia", "mercado", "infra"]
 draft: false
 ---
 
 {{< meta-data >}}
 
-Visita técnica à Oracle no Morumbi, organizada pela Fatec Praia Grande. 13 andares de infraestrutura enterprise, Data Centers, IA Cora propria com andar dedicado e entimento de produtos Oracle como om APEX.
+Visita técnica à Oracle no Morumbi, organizada pela Fatec Praia Grande. 13 andares de infraestrutura enterprise, Data Centers, IA Cora própria com andar dedicado e entendimento de produtos Oracle como o APEX.
 
 ## A chegada
 

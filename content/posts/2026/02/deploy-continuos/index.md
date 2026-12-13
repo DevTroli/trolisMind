@@ -1,13 +1,11 @@
 ---
-title: "Deploy Continuos"
+title: "Deploy Contínuo"
 description: "Deploy frequente além de uma boa prática técnica - é filosofia de vida contra procrastinação."
 date: 2026-02-17T11:38:34-03:00
 author: "Troli"
-posttype: ["careernotes"]     # OBRIGATÓRIO - escolha 1: rant, deepdives, careernotes, snippets, design, library, offtopic
-milestone: []    # Opcional: qual saga editorial pertence
-roadmap: []      # Opcional: qual guia/roadmap se relaciona
-tags: ["deploy", "ci-cd", "devops", "boas-praticas"]
-draft: false      # Sempre inicia como rascunho
+posttype: ["gestao"]
+tags: ["delivery", "deploy", "ci-cd", "boas-praticas"]
+draft: false
 ---
 
 {{< meta-data >}}

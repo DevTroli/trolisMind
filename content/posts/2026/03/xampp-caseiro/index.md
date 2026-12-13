@@ -1,12 +1,10 @@
 ---
-title: "Fiz o meu proprio Xampp (DIY)"
+title: "Fiz o meu próprio XAMPP (DIY)"
 description: "Tentei montar meu próprio ambiente de desenvolvimento — Nginx, PostgreSQL e PHP-FPM no Arch Linux."
 date: 2026-03-26T11:36:32-03:00
 author: "Troli"
-posttype: ["snippets"]
-milestone: []
-roadmap: []
-tags: ["dev-web", "DIY", "linux"]
+posttype: ["engenharia"]
+tags: ["dev-web", "linux", "infra"]
 draft: false
 ---
 

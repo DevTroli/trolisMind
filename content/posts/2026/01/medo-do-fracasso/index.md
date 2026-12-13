@@ -3,12 +3,8 @@ title: "Você não é perfeccionista, você é um medroso com uma desculpa"
 description: "Por que 15 projetos na gaveta não fazem de você um desenvolvedor, fazem de você um covarde organizado."
 date: 2026-01-23T11:14:25-03:00
 author: "Troli"
-posttype: ["careernotes"]
-milestone: []    # Opcional: qual saga editorial pertence
-roadmap: []      # Opcional: qual guia/roadmap se relaciona
-tags: ["mvp", "carreira", "mentalidade", "soft-skills"]
-type: "page"
-layout: "single"
+posttype: ["gestao"]
+tags: ["mvp", "delivery", "carreira", "mentalidade"]
 draft: false
 ---
 
@@ -33,7 +29,7 @@ Este comportamento reflete uma mentalidade tóxica que confunde qualidade com pe
 
 A verdade incômoda é que desenvolvedores frequentemente se apaixonam mais pelo processo de criar do que pelo resultado de entregar. É mais confortável refatorar pela décima vez do que enfrentar o feedback real de usuários reais... isso se houverem usuários reais.
 
-## Síndrome do Impostor Tecnlógica
+## Síndrome do Impostor Tecnológica
 A constante evolução tecnológica cria um paradoxo cruel: quanto mais você aprende, mais percebe que não sabe. Esta realidade alimenta a síndrome do impostor, fazendo desenvolvedores experientes questionarem sua competência constantemente.
 
 O problema se agrava quando a cultura da empresa ou da comunidade pune quem admite não saber algo. Code reviews que destacam ignorância ao invés de promover aprendizado, ambientes onde pedir ajuda é visto como fraqueza, e a romantização do "desenvolvedor ninja" que resolve tudo sozinho.

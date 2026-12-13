@@ -1,15 +1,19 @@
-{{ $count := 6 }} {{ with .Get "count" }} {{ $count = . | int }} {{ end }}
+{{ $count := 6 }}
+{{ with .Get "count" }}{{ $count = . | int }}{{ end }}
 
 <div class="recent-posts">
-  {{ range first $count (where site.RegularPages "Section" "posts") }}
-  <article class="post-card">
-    <h5><a href="{{ .RelPermalink }}">{{ .Title }}</a></h5>
-    <div class="post-meta">
-      <time>{{ .Date.Format "02 Jan 2006" }} </time>
-      {{ if .Params.posttype }}
-      <span class="post-type">| {{ index .Params.posttype 0 | title }}</span>
+  {{ range first $count (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+  <article class="post-card" style="margin-bottom: 1rem">
+    <h4 style="margin-bottom: 0.2rem"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h4>
+    <div class="post-meta" style="font-size: 0.875rem; opacity: 0.72">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time>
+      {{ with .Params.posttype }}
+      <span class="post-type"> · {{ index . 0 | title }}</span>
       {{ end }}
     </div>
+    {{ with .Params.description }}
+    <p style="margin-top: 0.25rem; font-size: 0.92rem; opacity: 0.85">{{ . }}</p>
+    {{ end }}
   </article>
   {{ end }}
 </div>

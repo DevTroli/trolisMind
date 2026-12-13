@@ -1,12 +1,10 @@
 ---
 title: "Hub Pablotroli.com"
-description: ""
+description: "As decisões de concepção, escopo e arquitetura por trás da primeira versão do meu hub pessoal em pablotroli.com."
 date: 2026-03-05T20:11:54-03:00
 author: "Troli"
-posttype: ["snippets"]
-milestone: []
-roadmap: []
-tags: ["homemade", "dev-web"]
+posttype: ["engenharia"]
+tags: ["portfolio", "dev-web", "escopo"]
 draft: false
 ---
 
@@ -136,7 +134,7 @@ Lançar algo funcional e com identidade forte é mais valioso do que segurar esp
 
 ---
 
-_Você pode ver o resultado em [pablotroli.com](https://pablotroli.com) e o código no [GitHub](https://github.com/DevTroli/portfolio-hub)._
+_Você pode ver o resultado em [pablotroli.com](https://pablotroli.com) e o código no [GitHub](https://github.com/DevTroli/pablotroli.com)._
 
 ---
 
