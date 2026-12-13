@@ -3,10 +3,8 @@ title: "Como fiz o deploy desse blog"
 description: "Hugo + Hextra + Vercel em 30 minutos de setup"
 date: 2026-01-31T12:11:13-03:00
 author: "Troli"
-posttype: ["snippets"]
-milestone: []    # Opcional: qual saga editorial pertence
-roadmap: []      # Opcional: qual guia/roadmap se relaciona
-tags: ["deploy ", "vercel ", "devops"]
+posttype: ["engenharia"]
+tags: ["deploy", "vercel", "devops"]
 draft: false
 ---
 
@@ -234,7 +232,7 @@ Hora de escrever o próximo post. E o próximo. E o próximo...
  [Meu Novo Blog - Como Eu Fiz](https://imfing.github.io/hextra/)
 
 **Repositório do blog:**
- [Troli's Mind](github.com/DevTroli/trolismind)
+ [Troli's Mind](https://github.com/DevTroli/trolisMind)
 
 ---
 

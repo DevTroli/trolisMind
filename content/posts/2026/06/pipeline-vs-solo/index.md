@@ -1,12 +1,10 @@
 ---
 title: "Quanto custa o bug?"
-description: ""
+description: "Benchmark empírico de 14 rodadas em PHP, Go e Rust: quando um pipeline de agentes compensa o custo e quando é só overhead."
 date: 2026-06-23T17:38:26-03:00
 author: "Troli"
-posttype: ["deepdives"]
-milestone: []
-roadmap: []
-tags: ["llm", "benchmark-agents", "A.I" ]
+posttype: ["gestao"]
+tags: ["gestao-tech", "ia", "llm", "benchmark"]
 draft: false
 ---
 
@@ -34,9 +32,8 @@ Testei em 3 níveis de complexidade com stacks radicalmente diferentes, escolhid
 
 ## Os Números
 
-| **Fácil (PHP)**   | **Fácil (PHP)** | **Médio (Go)** | **Médio (Go)** | **Difícil (Rust)** | **Difícil (Rust)** |                    |
-| ----------------- | :-------------: | :------------: | :------------: | :----------------: | :----------------: | :----------------: |
-|                   |      Solo       |    Pipeline    |      Solo      |      Pipeline      |        Solo        |      Pipeline      |
+| Métrica | Fácil (PHP) · Solo | Fácil (PHP) · Pipeline | Médio (Go) · Solo | Médio (Go) · Pipeline | Difícil (Rust) · Solo | Difícil (Rust) · Pipeline |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Score médio**   |      79.7       |      89.5      |      89.0      |        84.0        |        56.7        |        81.0        |
 | **Melhor rep**    |       87        |       90       |       90       |         87         |         74         |         84         |
 | **Duração média** |     ~19min      |     ~97min     |     ~75min     |      ~111min       |       ~90min       |      ~130min       |
@@ -98,11 +95,11 @@ Na próxima vez que for pedir a um LLM algo, se pergunte: **quanto custa o bug?*
 Este post é a âncora de uma série de 4 artigos que aprofundam aspectos específicos dos dados. Cada um pode ser lido de forma independente, mas faz mais sentido na ordem:
 
 - **[Otimização Prematura em Agents](https://blog.pablotroli.com/posts/2026/05/otimizacao-prematura/)** — a ironia de montar um pipeline para testar se pipeline agrega valor, e o que Knuth diria sobre isso
-- **[A Linha Tênue Entre "Funciona" e "Colapso"](https://blog.pablotroli.com/posts/2026/06/colapso-ou-funciona/)** — por que Solo cai 32 pontos e Pipeline cai 3 pontos no mesmo salto de complexidade
-- **[Toda Decisão de Engenharia é Econômica](https://blog.pablotroli.com/posts/2026/07/economia-do-bug/)** — o framework custo(audit) vs custo(bug) e como aplicar a qualquer decisão técnica
-- **[Posso Só Melhorar o Prompt?](https://blog.pablotroli.com/posts/2026/07/prompt-ou-pipeline/)** — sim, mas você não vai querer quando descobrir o custo invisível de ser o seu próprio audit agent
+- **A Linha Tênue Entre "Funciona" e "Colapso"** *(em preparação)* — por que Solo cai 32 pontos e Pipeline cai 3 pontos no mesmo salto de complexidade
+- **Toda Decisão de Engenharia é Econômica** *(em preparação)* — o framework custo(audit) vs custo(bug) e como aplicar a qualquer decisão técnica
+- **Posso Só Melhorar o Prompt?** *(em preparação)* — sim, mas você não vai querer quando descobrir o custo invisível de ser o seu próprio audit agent
 
-_Dados brutos, logs completos e rubrica de avaliação: [github.com/pablotroli/benchmark-pipeline-vs-solo](https://github.com/pablotroli/benchmark-pipeline-vs-solo)_
+_Dados brutos, logs completos e rubrica de avaliação: [github.com/DevTroli/benchmark-pipeline-vs-solo](https://github.com/DevTroli/benchmark-pipeline-vs-solo)_
 
 ---
 

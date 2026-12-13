@@ -1,5 +1,5 @@
 title: "Troli's Mind"
-baseURL: "https://blog.pablotroli.com/" 
+baseURL: "https://blog.pablotroli.com/"
 locale: "pt-BR"
 defaultContentLanguage: "pt-br"
 enableEmoji: true
@@ -43,40 +43,48 @@ markup:
 # ===== MENU PRINCIPAL (NAVBAR) =====
 menu:
   main:
-    - name: Theme
-      weight: 0
-      params:
-        type: theme-toggle
+    - name: Posts
+      pageRef: /posts
+      weight: 1
+
+    - name: Produto
+      pageRef: /posttype/produto
+      weight: 2
 
     - name: Sobre
       pageRef: /sobre
-      weight: 1
+      weight: 3
 
-    - name: GitHub ↗
-      url: "https://github.com/DevTroli/trolisMind"
-      weight: 2
-      params:
-        icon: github   
+    - name: Portfólio ↗
+      url: "https://pablotroli.com"
+      weight: 4
 
     - name: Search
-      weight: 3
+      weight: 5
       params:
         type: search
-    
+
+    - name: Theme
+      weight: 6
+      params:
+        type: theme-toggle
+
     - name: RSS
       url: "/index.xml"
-      weight: 4
+      weight: 7
       params:
         icon: rss
 
 author:
-  name: "Troli"
+  name: "Pablo Troli"
   email: "contato@pablotroli.com"
 
 params:
-  description: "Backup do cérebro sobre assuntos tech, sociais, cultura e filosofia"
-  author: "Troli"
+  description: "Produto digital, gestão tech e decisões de engenharia na prática — do discovery ao deploy."
+  author: "Pablo Troli"
   authorEmail: "contato@pablotroli.com"
+  images:
+    - "/images/og-default.jpg"
   pageWidth: "full"
 
   # ===== NAVBAR =====
@@ -94,10 +102,10 @@ params:
 
   # ===== FOOTER =====
   footer:
-    enable: false
+    enable: true
     displayCopyright: true
     displayPoweredBy: false
-    copyright: "© 2025 Troli's Mind — Conteúdo com autenticidade, profundidade e contexto"
+    copyright: "© 2026 Pablo Troli · pablotroli.com · contato@pablotroli.com"
 
   # ===== SEO =====
   seo:

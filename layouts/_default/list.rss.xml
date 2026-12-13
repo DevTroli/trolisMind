@@ -1,32 +1,26 @@
 {{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>{{ .Site.Title }} – {{ .Title }}</title>
+    <title>{{ if eq .Title .Site.Title }}{{ .Site.Title }}{{ else }}{{ .Title }} – {{ .Site.Title }}{{ end }}</title>
     <link>{{ .Permalink }}</link>
-    <description>Recent content {{ if ne .Title .Site.Title }}{{ with .Title }}in {{ . }} {{ end }}{{ end }}on {{ .Site.Title }}</description>
+    <description>{{ with .Site.Params.description }}{{ . }}{{ else }}Artigos recentes em {{ .Site.Title }}{{ end }}</description>
     <generator>Hugo -- gohugo.io</generator>{{ with .Site.Language.Locale }}
     <language>{{ . }}</language>{{ end }}
     {{ with .OutputFormats.Get "RSS" }}
     {{ printf "<atom:link href=%q rel=\"self\" type=%q />" .Permalink .MediaType | safeHTML }}
     {{ end }}
-    {{ if not $.Section }}
-    {{ $sections := .Site.Params.rss.sections | default (slice "posts") }}
-    {{ .Store.Set "rssPages" (first 50 (where $.Site.RegularPages "Type" "in" $sections)) }}
-    {{ else }}
-    {{ if $.Parent.IsHome }}
-    {{ .Store.Set "rssPages" (first 50 (where $.Site.RegularPages "Type" $.Section)) }}
-    {{ else }}
-    {{ .Store.Set "rssPages" (first 50 $.Pages) }}
-    {{ end }}
-    {{ end }}
-    {{ range (.Store.Get "rssPages") }}
+    {{- $pages := where $.Site.RegularPages "Section" "posts" -}}
+    {{- if and $.Section (ne $.Section "posts") -}}
+      {{- $pages = $.Pages -}}
+    {{- end -}}
+    {{- range (first 50 $pages.ByDate.Reverse) }}
     <item>
       <title>{{ .Title }}</title>
       <link>{{ .Permalink }}</link>
       <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
       <guid>{{ .Permalink }}</guid>
-      <description>{{ .Summary | html }}</description>
+      <description>{{ with .Params.description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 200 }}{{ end }}</description>
     </item>
-    {{ end }}
+    {{- end }}
   </channel>
 </rss>

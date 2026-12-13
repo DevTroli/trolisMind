@@ -3,10 +3,8 @@ title: "Quando a Orquestração de Agents É Otimização Prematura"
 description: "14 runs, 3 linguagens, 10 dias. Por que eu passei esse tempo testando numa jornada sobre orquestração de agents"
 date: 2026-05-17T10:39:43-03:00
 author: "Troli"
-posttype: ["rant"]
-milestone: []
-roadmap: []
-tags: ["benchmark-agents", "llm", "A.I"]
+posttype: ["gestao"]
+tags: ["gestao-tech", "ia", "llm", "benchmark"]
 draft: false
 ---
 
@@ -99,8 +97,8 @@ Otimização prematura em agents é sobre não perguntar _"quanto custa o bug?"_
 
 - [Benchmark agent solo vs multiagent](https://blog.pablotroli.com/posts/2026/06/pipeline-vs-solo/) — o benchmark completo com dados de todas as 14 runs
 - [A Linha Tênue Entre "Funciona" e "Colapsa"](https://blog.pablotroli.com/posts/2026/06/colapsa-ou-funciona/) — por que Solo cai 32 pontos e Pipeline cai 3 no mesmo salto de complexidade
-- [Toda Decisão de Engenharia é Econômica](/posts/2026/06/economia-do-bug/) — o framework custo(audit) vs custo(bug) aplicado a qualquer decisão técnica
-- [Posso Só Melhorar o Prompt?](/posts/2026/06/prompt-ou-pipeline/) — sim, mas você não vai querer quando ver o custo invisível
+- Toda Decisão de Engenharia é Econômica *(em preparação)* — o framework custo(audit) vs custo(bug) aplicado a qualquer decisão técnica
+- Posso Só Melhorar o Prompt? *(em preparação)* — sim, mas você não vai querer quando ver o custo invisível
 
 _Dados brutos e logs completos: [github.com/DevTroli/benchmark-pipeline-vs-solo](https://github.com/DevTroli/benchmark-pipeline-vs-solo)_
 

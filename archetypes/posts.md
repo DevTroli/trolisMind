@@ -2,55 +2,41 @@
 title: "{{ replace .Name "-" " " | title }}"
 description: ""
 date: {{ .Date }}
-author: "Troli"
-posttype: []     # OBRIGATÓRIO - escolha 1: rant, deepdives, careernotes, snippets, design, library, offtopic
-milestone: []    # Opcional: qual saga editorial pertence
-roadmap: []      # Opcional: qual guia/roadmap se relaciona
-tags: []         # 3-5 tags específicas
+author: "Pablo Troli"
+posttype: []     # OBRIGATÓRIO - escolha 1: produto, gestao, engenharia, carreira
+tags: []         # 3-5 tags em minúsculas e sem espaços (ex: produto, discovery, scrum, ia)
 draft: true      # Sempre inicia como rascunho
 ---
 
 {{< meta-data >}}
 
-## TL;DR (Too Long Dind't Read)
+## Resumo (TL;DR)
 
 [2-3 linhas falando do ponto central do post]
 
 ---
 
-## [Introdução / Contexto]
+## Contexto
 
-[Dê contexto do porque está escrevendo isso? Oque é possivel aprender?]
-
----
-
-## [Seção Principal 1]
-
-[Conteúdo...]
-
-### [Subseção se necessário]
-
-[Detalhes...]
+[Qual problema, decisão ou aprendizado motivou este texto?]
 
 ---
 
-## [Seção Principal 2]
+## Desenvolvimento
 
-[Conteúdo...]
+[Conteúdo estruturado...]
 
 ---
 
-## [Conclusão / O Que Fazer Com Isso]
+## O que fica
 
-[Fechamento + call-to-action ou próximos passos]
+[Fechamento prático e próximos passos]
 
 ---
 
 ## Fontes
 
-<!-- Se aplicável -->
 - [Link 1](url)
-- [Link 2](url)
 
 ---
 
